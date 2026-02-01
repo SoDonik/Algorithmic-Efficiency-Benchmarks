@@ -1,0 +1,353 @@
+[
+  {
+    "algorithm": "matching",
+    "variant": "optimized",
+    "input_file": "matching_n1000_d30.txt",
+    "input_size": 1000,
+    "time_seconds": 11.878477167,
+    "success": true,
+    "error": null
+  },
+  {
+    "algorithm": "matching",
+    "variant": "optimized",
+    "input_file": "matching_n1000_d50.txt",
+    "input_size": 1000,
+    "time_seconds": 12.690193,
+    "success": true,
+    "error": null
+  },
+  {
+    "algorithm": "matching",
+    "variant": "optimized",
+    "input_file": "matching_n1000_d70.txt",
+    "input_size": 1000,
+    "time_seconds": 11.278009375000003,
+    "success": true,
+    "error": null
+  },
+  {
+    "algorithm": "matching",
+    "variant": "optimized",
+    "input_file": "matching_n100_d30.txt",
+    "input_size": 100,
+    "time_seconds": 0.005585958000004609,
+    "success": true,
+    "error": null
+  },
+  {
+    "algorithm": "matching",
+    "variant": "optimized",
+    "input_file": "matching_n100_d50.txt",
+    "input_size": 100,
+    "time_seconds": 0.004454457999997885,
+    "success": true,
+    "error": null
+  },
+  {
+    "algorithm": "matching",
+    "variant": "optimized",
+    "input_file": "matching_n100_d70.txt",
+    "input_size": 100,
+    "time_seconds": 0.003828207999994504,
+    "success": true,
+    "error": null
+  },
+  {
+    "algorithm": "matching",
+    "variant": "optimized",
+    "input_file": "matching_n10_d30.txt",
+    "input_size": 10,
+    "time_seconds": 0.0019822909999973604,
+    "success": true,
+    "error": null
+  },
+  {
+    "algorithm": "matching",
+    "variant": "naive",
+    "input_file": "matching_n10_d30.txt",
+    "input_size": 10,
+    "time_seconds": 0.5479904589999975,
+    "success": true,
+    "error": null
+  },
+  {
+    "algorithm": "matching",
+    "variant": "optimized",
+    "input_file": "matching_n10_d50.txt",
+    "input_size": 10,
+    "time_seconds": 0.007797625000002029,
+    "success": true,
+    "error": null
+  },
+  {
+    "algorithm": "matching",
+    "variant": "naive",
+    "input_file": "matching_n10_d50.txt",
+    "input_size": 10,
+    "time_seconds": 0.005033709000002773,
+    "success": true,
+    "error": null
+  },
+  {
+    "algorithm": "matching",
+    "variant": "optimized",
+    "input_file": "matching_n10_d70.txt",
+    "input_size": 10,
+    "time_seconds": 0.006017499999998677,
+    "success": true,
+    "error": null
+  },
+  {
+    "algorithm": "matching",
+    "variant": "naive",
+    "input_file": "matching_n10_d70.txt",
+    "input_size": 10,
+    "time_seconds": 0.003746249999998952,
+    "success": true,
+    "error": null
+  },
+  {
+    "algorithm": "matching",
+    "variant": "optimized",
+    "input_file": "matching_n200_d30.txt",
+    "input_size": 200,
+    "time_seconds": 0.032348374999997986,
+    "success": true,
+    "error": null
+  },
+  {
+    "algorithm": "matching",
+    "variant": "optimized",
+    "input_file": "matching_n200_d50.txt",
+    "input_size": 200,
+    "time_seconds": 0.031579083000004005,
+    "success": true,
+    "error": null
+  },
+  {
+    "algorithm": "matching",
+    "variant": "optimized",
+    "input_file": "matching_n200_d70.txt",
+    "input_size": 200,
+    "time_seconds": 0.024204666999999347,
+    "success": true,
+    "error": null
+  },
+  {
+    "algorithm": "matching",
+    "variant": "optimized",
+    "input_file": "matching_n20_d30.txt",
+    "input_size": 20,
+    "time_seconds": 0.0017345830000010665,
+    "success": true,
+    "error": null
+  },
+  {
+    "algorithm": "matching",
+    "variant": "naive",
+    "input_file": "matching_n20_d30.txt",
+    "input_size": 20,
+    "time_seconds": 0.0852031249999996,
+    "success": true,
+    "error": null
+  },
+  {
+    "algorithm": "matching",
+    "variant": "optimized",
+    "input_file": "matching_n20_d50.txt",
+    "input_size": 20,
+    "time_seconds": 0.0019387920000042413,
+    "success": true,
+    "error": null
+  },
+  {
+    "algorithm": "matching",
+    "variant": "naive",
+    "input_file": "matching_n20_d50.txt",
+    "input_size": 20,
+    "time_seconds": 1.1933175419999955,
+    "success": true,
+    "error": null
+  },
+  {
+    "algorithm": "matching",
+    "variant": "optimized",
+    "input_file": "matching_n20_d70.txt",
+    "input_size": 20,
+    "time_seconds": 0.003490917000000593,
+    "success": true,
+    "error": null
+  },
+  {
+    "algorithm": "matching",
+    "variant": "naive",
+    "input_file": "matching_n20_d70.txt",
+    "input_size": 20,
+    "time_seconds": 11.604454208,
+    "success": true,
+    "error": null
+  },
+  {
+    "algorithm": "matching",
+    "variant": "optimized",
+    "input_file": "matching_n500_d30.txt",
+    "input_size": 500,
+    "time_seconds": 0.7725276250000022,
+    "success": true,
+    "error": null
+  },
+  {
+    "algorithm": "matching",
+    "variant": "optimized",
+    "input_file": "matching_n500_d50.txt",
+    "input_size": 500,
+    "time_seconds": 1.0199761669999958,
+    "success": true,
+    "error": null
+  },
+  {
+    "algorithm": "matching",
+    "variant": "optimized",
+    "input_file": "matching_n500_d70.txt",
+    "input_size": 500,
+    "time_seconds": 0.757259249999997,
+    "success": true,
+    "error": null
+  },
+  {
+    "algorithm": "matching",
+    "variant": "optimized",
+    "input_file": "matching_n50_d30.txt",
+    "input_size": 50,
+    "time_seconds": 0.003148500000001775,
+    "success": true,
+    "error": null
+  },
+  {
+    "algorithm": "matching",
+    "variant": "optimized",
+    "input_file": "matching_n50_d50.txt",
+    "input_size": 50,
+    "time_seconds": 0.0023890000000008627,
+    "success": true,
+    "error": null
+  },
+  {
+    "algorithm": "matching",
+    "variant": "optimized",
+    "input_file": "matching_n50_d70.txt",
+    "input_size": 50,
+    "time_seconds": 0.0021355839999941395,
+    "success": true,
+    "error": null
+  },
+  {
+    "algorithm": "tree",
+    "variant": "optimized",
+    "input_file": "tree_n100000_q1000.txt",
+    "input_size": 100000,
+    "time_seconds": 0.38583162500000157,
+    "success": true,
+    "error": null
+  },
+  {
+    "algorithm": "tree",
+    "variant": "naive",
+    "input_file": "tree_n100000_q1000.txt",
+    "input_size": 100000,
+    "time_seconds": 60,
+    "success": false,
+    "error": "Timeout exceeded"
+  },
+  {
+    "algorithm": "tree",
+    "variant": "optimized",
+    "input_file": "tree_n10000_q1000.txt",
+    "input_size": 10000,
+    "time_seconds": 0.016361708000005137,
+    "success": true,
+    "error": null
+  },
+  {
+    "algorithm": "tree",
+    "variant": "naive",
+    "input_file": "tree_n10000_q1000.txt",
+    "input_size": 10000,
+    "time_seconds": 60,
+    "success": false,
+    "error": "Timeout exceeded"
+  },
+  {
+    "algorithm": "tree",
+    "variant": "optimized",
+    "input_file": "tree_n1000_q1000.txt",
+    "input_size": 1000,
+    "time_seconds": 0.006835416999990684,
+    "success": true,
+    "error": null
+  },
+  {
+    "algorithm": "tree",
+    "variant": "naive",
+    "input_file": "tree_n1000_q1000.txt",
+    "input_size": 1000,
+    "time_seconds": 60,
+    "success": false,
+    "error": "Timeout exceeded"
+  },
+  {
+    "algorithm": "tree",
+    "variant": "optimized",
+    "input_file": "tree_n100_q100.txt",
+    "input_size": 100,
+    "time_seconds": 0.005563040999987834,
+    "success": true,
+    "error": null
+  },
+  {
+    "algorithm": "tree",
+    "variant": "naive",
+    "input_file": "tree_n100_q100.txt",
+    "input_size": 100,
+    "time_seconds": 60,
+    "success": false,
+    "error": "Timeout exceeded"
+  },
+  {
+    "algorithm": "tree",
+    "variant": "optimized",
+    "input_file": "tree_n50000_q1000.txt",
+    "input_size": 50000,
+    "time_seconds": 0.0538652500000012,
+    "success": true,
+    "error": null
+  },
+  {
+    "algorithm": "tree",
+    "variant": "naive",
+    "input_file": "tree_n50000_q1000.txt",
+    "input_size": 50000,
+    "time_seconds": 60,
+    "success": false,
+    "error": "Timeout exceeded"
+  },
+  {
+    "algorithm": "tree",
+    "variant": "optimized",
+    "input_file": "tree_n5000_q1000.txt",
+    "input_size": 5000,
+    "time_seconds": 0.01162008300002526,
+    "success": true,
+    "error": null
+  },
+  {
+    "algorithm": "tree",
+    "variant": "naive",
+    "input_file": "tree_n5000_q1000.txt",
+    "input_size": 5000,
+    "time_seconds": 60,
+    "success": false,
+    "error": "Timeout exceeded"
+  }
+]

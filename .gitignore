@@ -1,0 +1,27 @@
+# Compiled binaries
+bin/
+*.o
+*.out
+
+# Generated data (reproducible via `make generate`)
+data/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor/IDE files
+*.swp
+*.swo
+.vscode/
+.idea/
+*.sublime-*
+
+# Temporary files
+*.tmp
+*.log
